@@ -7,17 +7,19 @@ import { BrowserRouter } from "react-router";
 import ProductTask from "./route-path-using-api/ProductTask";
 
 import CartTask from "./route-path-using-api/CartTask";
+import Root from "./usereducer/usecontext/Root";
 
 function App() {
   return (
     <div>
-      {/* <BasicAPIs /> */}
+      <BasicAPIs />
       {/* <UserAPIs /> */}
       {/* <UserApp /> */}
       <BrowserRouter>
-        <ProductTask />
+        {/* <ProductTask /> */}
         {/* <CartTask /> */}
       </BrowserRouter>
+      <Root />
     </div>
   );
 }
